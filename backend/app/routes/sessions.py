@@ -301,7 +301,7 @@ def add_results(
                 if val is not None:
                     setattr(existing, key, val)
         else:
-            db_result = ComparisonResult(accommodation_id=item.accommodation_id, **item.model_dump(exclude_none=True))
+            db_result = ComparisonResult(accommodation_id=item.accommodation_id, **item.model_dump(exclude_none=True, exclude={"accommodation_id"}))
             db.add(db_result)
 
     db.commit()
@@ -373,7 +373,7 @@ def calc_results(
                 if val is not None:
                     setattr(existing, f, val)
         else:
-            db_result = ComparisonResult(accommodation_id=item.accommodation_id, **item.model_dump(exclude_none=True))
+            db_result = ComparisonResult(accommodation_id=item.accommodation_id, **item.model_dump(exclude_none=True, exclude={"accommodation_id"}))
             db.add(db_result)
 
     db.commit()
