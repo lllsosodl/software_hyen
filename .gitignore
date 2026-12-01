@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-file.txt
+
+# SQLite
+*.db
+*.sqlite
+*.sqlite3
+app.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build / 배포
+dist/
+build/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# 환경 변수 (실제는 .env.example 만 커밋)
+.env
+.env.local
+
+# Node (프론트엔드용, 지금은 없어도 기록)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
