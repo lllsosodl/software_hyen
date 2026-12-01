@@ -1,0 +1,35 @@
+name: 로봇검사 — 백엔드 API 테스트
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - "backend/**"
+      - ".github/workflows/robot-test.yml"
+
+jobs:
+  robot-test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.12"]
+
+    steps:
+      - name: 체크아웃
+        uses: actions/checkout@v4
+
+      - name: Python 설정
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 의존성 설치
+        working-directory: backend
+        run: |
+          pip install --break-system-packages \
+            fastapi uvicorn sqlalchemy pydantic httpx2 pytest
+
+      - name: 로봇검사 실행
+        working-directory: backend
+        run: |
+          python -m pytest tests/ -v --tb=short
