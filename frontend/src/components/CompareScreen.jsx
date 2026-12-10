@@ -499,21 +499,12 @@ const styles = {
     fontWeight: 600,
     whiteSpace: "nowrap",
   },
-  thWidth: {
-    ...styles.th,
-    width: 50,
-  },
   tr: {
     borderBottom: "1px solid #eef2f7",
   },
   td: {
     padding: "10px 12px",
     verticalAlign: "middle",
-  },
-  tdWidth: {
-    ...styles.td,
-    width: 50,
-    textAlign: "center",
   },
   existsBadge: {
     display: "inline-block",
@@ -603,14 +594,6 @@ const styles = {
     fontSize: 12,
     color: "#555",
   },
-  calcLabelSm: {
-    ...styles.calcLabel,
-    fontSize: 12,
-  },
-  calcLabelWide: {
-    ...styles.calcLabel,
-    gridColumn: "1 / -1",
-  },
   calcLabelReq: {
     color: "#b03a2e",
     marginLeft: 2,
@@ -629,10 +612,6 @@ const styles = {
     fontSize: 14,
     width: 70,
     background: "#fff",
-  },
-  calcInputWide: {
-    ...styles.calcInput,
-    width: "100%",
   },
   calcSelect: {
     padding: "8px 10px",
@@ -667,3 +646,10 @@ const styles = {
     color: "#6d5200",
   },
 };
+
+// styles 객체 선언이 끝난 뒤에 다른 스타일을 참조하는 항목을 추가한다 (초기화 전 접근 방지)
+styles.thWidth = { ...styles.th, width: 50 };
+styles.tdWidth = { ...styles.td, width: 50, textAlign: "center" };
+styles.calcLabelSm = { ...styles.calcLabel, fontSize: 12 };
+styles.calcLabelWide = { ...styles.calcLabel, gridColumn: "1 / -1" };
+styles.calcInputWide = { ...styles.calcInput, width: "100%" };
