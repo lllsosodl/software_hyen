@@ -39,7 +39,7 @@ export default function SearchForm({ onSubmit, loading }) {
         <div style={styles.field}>
           <label style={styles.label}>
             <strong>1박 예산 *</strong>
-            <span style={styles.labelHint}>예: 10만 원 이하</span>
+            <span style={styles.labelHint}>예: 10만 원 이하, 30만원</span>
           </label>
           <input
             style={styles.input}
