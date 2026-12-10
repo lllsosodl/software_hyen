@@ -58,7 +58,7 @@ export default function CompareScreen({ sessionId, onCalcAndShow, loading, reset
   };
 
   const handleDelete = async (id) => {
-    if (!confirm("이 숙소를 삭제하시겠습니까?”)) return;
+    if (!confirm("이 숙소를 삭제하시겠습니까?")) return;
     try {
       await api.deleteAccommodation(id);
       const sess = await api.getSession(sessionId);
