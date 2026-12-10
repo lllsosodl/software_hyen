@@ -255,10 +255,6 @@ const styles = {
     padding: "8px 10px",
     color: "#333",
   },
-  tdCenter: {
-    ...styles.td,
-    textAlign: "center",
-  },
   gradeBadge: {
     display: "inline-block",
     padding: "3px 10px",
@@ -422,3 +418,6 @@ const styles = {
     cursor: "pointer",
   },
 };
+
+// styles 객체 선언이 끝난 뒤에 다른 스타일을 참조하는 항목을 추가한다 (초기화 전 접근 방지)
+styles.tdCenter = { ...styles.td, textAlign: "center" };
