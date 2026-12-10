@@ -23,6 +23,10 @@
 │           ├── accommodations.py
 │           └── sessions.py
 ├── frontend/
+    ├── package.json  
+    ├── vercel.json 
+    ├── src/
+    └── ...
 │   └── src/
 │       ├── components/
 │       └── api/
