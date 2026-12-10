@@ -52,25 +52,8 @@ export default function SearchForm({ onSubmit, loading }) {
 
         <div style={styles.field}>
           <label style={styles.label}>
-            <strong>예산 금액 (원, 선택)</strong>
-            <span style={styles.labelHint}>자동 점수 계산용 — 비워두면 recalculate 가능</span>
-          </label>
-          <input
-            style={styles.input}
-            type="number"
-            value={budget_amount}
-            onChange={(e) => setBudgetAmount(e.target.value)}
-            placeholder="예: 100000"
-            min={0}
-          />
-        </div>
-
-        <div style={styles.field}>
-          <label style={styles.label}>
             <strong>내 상황 (선택)</strong>
-            <span style={styles.labelHint}>
-              예: "혼자 간다, 밤늦게 귀가한다" — 위치가 자동 반영됨
-            </span>
+            <span style={styles.labelHint}>예: "혼자 간다, 밤늦게 귀가한다"</span>
           </label>
           <textarea
             style={styles.textarea}
@@ -95,7 +78,7 @@ export default function SearchForm({ onSubmit, loading }) {
       </form>
 
       <div style={styles.hintBox}>
-        <strong>💡 사용 예시</strong>
+        <strong>사용 예시</strong>
         <ul>
           <li>
             <code>오사카 난바, 1박 10만 원 이하 숙소 찾아줘</code>
