@@ -1,5 +1,6 @@
 # 숙소추천 — 세션(Session) + 결과(Result) + Export 라우트
 import json
+import re
 from typing import Any, Optional
 
 from fastapi import APIRouter, Depends, HTTPException, Query
