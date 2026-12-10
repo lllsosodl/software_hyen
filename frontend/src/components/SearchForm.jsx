@@ -45,7 +45,7 @@ export default function SearchForm({ onSubmit, loading }) {
             style={styles.input}
             value={budget_str}
             onChange={(e) => setBudgetStr(e.target.value)}
-            placeholder="예: 10만 원 이하"
+            placeholder="예: 10만 원 이하, 30만원"
             required
           />
         </div>
